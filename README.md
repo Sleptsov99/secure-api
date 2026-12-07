@@ -44,7 +44,7 @@ curl -i http://127.0.0.1:5000/api/data -H "Authorization: Bearer $TOKEN"   # 200
 - **SAST:** Bandit (статический анализ кода)
 - **SCA:** pip-audit (проверка зависимостей на известные уязвимости)
 
-Последний успешный запуск: **ВСТАВИТЬ ССЫЛКУ**
+Последний успешный запуск: **https://github.com/Sleptsov99/secure-api/actions/runs/47828197098/job/146659878908 **
 
 ### Скриншоты
 
